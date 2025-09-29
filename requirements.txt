@@ -1,0 +1,8 @@
+# Python dependencies for AI Smart Home Assistant
+requests>=2.25.1
+RPi.GPIO>=0.7.0; platform_machine=="armv7l" or platform_machine=="aarch64"
+
+# Note: 
+# - requests: For HTTP communication with Ollama API
+# - RPi.GPIO: Only required on Raspberry Pi hardware (conditional install)
+# - json and sys are built-in Python modules (no need to install)
